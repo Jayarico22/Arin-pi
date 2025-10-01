@@ -1,0 +1,14 @@
+
+[Unit]
+Description=Arin Tactical Terminal
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/node /home/pi/arin-pi-terminal/voice-loop.js
+WorkingDirectory=/home/pi/arin-pi-terminal
+Restart=always
+User=pi
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
